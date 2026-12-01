@@ -9,6 +9,7 @@ const userSchema = new mongoose.Schema(
       minlength: 2,
       maxlength: 80,
     },
+    
     email: {
       type: String,
       required: true,
@@ -17,6 +18,7 @@ const userSchema = new mongoose.Schema(
       trim: true,
       maxlength: 254,
     },
+
     passwordHash: {
       type: String,
       required: true,
@@ -25,5 +27,5 @@ const userSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
-
+//exported the mongoose model
 export default mongoose.model("User", userSchema);
